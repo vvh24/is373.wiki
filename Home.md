@@ -1,1 +1,2 @@
-Welcome to the is373 wiki!
+
+# Welcome to the IS373 wiki!
